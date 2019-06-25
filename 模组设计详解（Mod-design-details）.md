@@ -31,7 +31,7 @@
 
 示例代码：
 ```java
-@Mod(id = 'examplemod')
+@Mod(id = "examplemod")
 public class ExampleMod {
 
     @Inject
