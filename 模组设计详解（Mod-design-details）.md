@@ -15,6 +15,18 @@
 |Initialization（初始化）|在此阶段初始化模组|`ModLifecycleEvent.Initialization`|
 |PostInitialization（后初始化）|通知模组已初始化完毕|`ModLifecycleEvent.PostInitialization`|
 
+### 依赖注入
+|名称|类型|描述|
+|---|---|---|
+|注入器|`com.google.inject.Injector`|当前模组使用的注入器|
+|引擎|`engine.Engine`|当前引擎的对象|
+|所在侧|`engine.util.Side`|当前引擎所在侧|
+|运行环境|`engine.util.RuntimeEnvironment`|当前引擎的运行环境|
+|模组容器|`engine.mod.ModContainer`|当前模组的容器对象|
+|主类实例|主类类型|当前模组的主类实例|
+|日志|`org.slf4j.Logger`|当前模组的日志对象|
+|模组资产|`engine.mod.ModAssets`|当前模组的资产对象|
+
 ### 卸载阶段（待定）
 |阶段|主要工作|对应事件|
 |---|---|---|
