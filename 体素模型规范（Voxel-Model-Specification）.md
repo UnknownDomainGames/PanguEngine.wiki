@@ -2,7 +2,7 @@
 - textures: 纹理列表
   - \[texture\]: \[string\] 纹理路径
 - fullFaces: \[array\{"up", "down", "north", "south", "east", "west"\}\] 该模型完整的面
-- cubes: 元素列表
+- cubes: 立方体列表
   - \[array\]
     - from: \[x, y, z\] 立方体的起始点
     - to: \[x, y, z\] 立方体的结束点
