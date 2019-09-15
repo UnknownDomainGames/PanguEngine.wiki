@@ -1,0 +1,5 @@
+- BaseColor: [color] 基本颜色
+- DirectionalLights: 平行光列表
+  - [array]
+    - [vector3f] 平行光方向
+- Texture: [string] 天空盒纹理
