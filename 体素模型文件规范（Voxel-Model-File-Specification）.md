@@ -7,7 +7,7 @@
     - From: \[x, y, z\] 立方体的起始点
     - To: \[x, y, z\] 立方体的结束点
     - Faces: 立方体的面
-      - \["up", "down", "north", "south", "east", "west"\]:
+      - \["Up", "Down", "North", "South", "East", "West"\]: 该面朝向的方向
         - Texture: \[string\] 纹理路径
         - UV: \[x, y, z, w\] 纹理坐标
         - CullFaces: \[array\{"Up", "Down", "North", "South", "East", "West"\}\] 剔除该面需要被遮挡的面
