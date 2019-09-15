@@ -1,13 +1,13 @@
-- parent: \[string\] 父模型
-- textures: 纹理列表
-  - \[texture\]: \[string\] 纹理路径
-- fullFaces: \[array\{"up", "down", "north", "south", "east", "west"\}\] 该模型完整的面
-- cubes: 立方体列表
+- Parent: \[string\] 父模型
+- Textures: 纹理列表
+  - \[Texture\]: \[string\] 纹理路径
+- FullFaces: \[array\{"up", "down", "north", "south", "east", "west"\}\] 该模型完整的面
+- Cubes: 立方体列表
   - \[array\]
-    - from: \[x, y, z\] 立方体的起始点
-    - to: \[x, y, z\] 立方体的结束点
-    - faces: 立方体的面
+    - From: \[x, y, z\] 立方体的起始点
+    - To: \[x, y, z\] 立方体的结束点
+    - Faces: 立方体的面
       - \["up", "down", "north", "south", "east", "west"\]:
-        - texture: \[string\] 纹理路径
-        - uv: \[x, y, z, w\] 纹理坐标
-        - cullFaces: \[array\{"up", "down", "north", "south", "east", "west"\}\] 剔除该面需要被遮挡的面
+        - Texture: \[string\] 纹理路径
+        - UV: \[x, y, z, w\] 纹理坐标
+        - CullFaces: \[array\{"up", "down", "north", "south", "east", "west"\}\] 剔除该面需要被遮挡的面
