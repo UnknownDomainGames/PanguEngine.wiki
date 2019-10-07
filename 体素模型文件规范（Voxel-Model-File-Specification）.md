@@ -1,13 +1,35 @@
-- Parent: \[string\] 父模型
-- Textures: 纹理列表
-  - \[Texture\]: \[string\] 纹理路径
-- FullFaces: \[array\{"Up", "Down", "North", "South", "East", "West"\}\] 该模型完整的面
-- Cubes: 立方体列表
-  - \[array\]
-    - From: \[x, y, z\] 立方体的起始点
-    - To: \[x, y, z\] 立方体的结束点
-    - Faces: 立方体的面
-      - \["Up", "Down", "North", "South", "East", "West"\]: 该面朝向的方向
-        - Texture: \[string\] 纹理路径
-        - UV: \[x, y, z, w\] 纹理坐标
-        - CullFaces: \[array\{"Up", "Down", "North", "South", "East", "West"\}\] 剔除该面需要被遮挡的面
+```json
+{
+    "Parent": "<父模型>",
+    "Textures": {
+        "<纹理名>": "<纹理URL或纹理名>"
+    },
+    "FullFaces": [
+        // 模型为完整的1x1正方形的面, 可选值为'Up','Down','North','South','East','West'
+        "Up", "Down", "North", "South", "East", "West"
+    ],
+    "Cubes": [
+        {
+            "From": [
+                "<x>", "<y>", "<z>"
+            ],
+            "To": [
+                "<x>", "<y>", "<z>"
+            ],
+            "Faces": {
+                // 立方体面，可选值为'Up','Down','North','South','East','West'
+                "Up": {
+                    "Texture": "<纹理URL或纹理名>",
+                    "UV": [
+                        "<x>", "<y>", "<z>", "<w>"
+                    ],
+                    "CullFaces": [
+                        // 该面被剔除需要遮挡的面, 可选值为'Up','Down','North','South','East','West'
+                        "Up", "Down", "North", "South", "East", "West"
+                    ]
+                }
+            }
+        }
+    ]
+}
+```
