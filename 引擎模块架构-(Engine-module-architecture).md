@@ -1,1 +1,0 @@
-![Architecture](引擎模块设计.svg)
