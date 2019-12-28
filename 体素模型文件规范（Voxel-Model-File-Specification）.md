@@ -24,6 +24,7 @@
                     "UV": [
                         "<x>", "<y>", "<z>", "<w>"
                     ],
+                    "RandomRotate": "<true/false>",
                     "CullFaces": [
                         "// 该面被剔除需要遮挡的面, 可选值为'Up','Down','North','South','East','West'",
                         "Up", "Down", "North", "South", "East", "West"
