@@ -1,5 +1,5 @@
 **相关链接（About）：**
-- [项目介绍（Introducing Project）](https://github.com/UnknownDomainGame/NullEngine/wiki/项目介绍（Introducing-Project）)
+- [项目介绍（Introducing Project）](https://github.com/UnknownDomainGame/NullEngine/wiki/Introducing-Project)
 
 **引擎设计（Design）：**
 - [引擎模块架构（Engine module architecture）](https://github.com/UnknownDomainGame/NullEngine/wiki/%E5%BC%95%E6%93%8E%E6%A8%A1%E5%9D%97%E6%9E%B6%E6%9E%84%EF%BC%88Engine-module-architecture%EF%BC%89)
