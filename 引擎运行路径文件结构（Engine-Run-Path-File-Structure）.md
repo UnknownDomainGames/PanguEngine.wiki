@@ -1,5 +1,5 @@
 \[ROOT\]: 引擎运行时的根目录
-- assetbundle：储存游戏资源包
+- asset_bundle：储存游戏资源包
 - config：储存配置文件
 - crashreport：储存崩溃报告
 - log：储存运行日志
