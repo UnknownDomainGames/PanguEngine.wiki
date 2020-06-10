@@ -9,8 +9,7 @@
 |PreInitialization（预初始化）|在此阶段可处理模组需要注入的对象，载入配置文件等|`ModLifecycleEvent.PreInitialization`|
 |RegistryConstruction（注册表构造）|注册注册表构造器|`ModRegistrationEvent.Construction`|
 |RegistrationStart（注册开始）|通知注册阶段的开始|`ModRegistrationEvent.Start`|
-|Registration（注册）|注册对象|`ModRegistrationEvent.Register<T>`|
-|AutoRegistration（自动注册）|注册`@AutoRegister`注解的对象|无|
+|Registration（注册）|注册对象，注册`@AutoRegister`注解的对象|`ModRegistrationEvent.Register<T>`|
 |RegistrationFinish（注册结束）|通知注册阶段的结束|`ModRegistrationEvent.Finish`|
 |Initialization（初始化）|在此阶段初始化模组|`ModLifecycleEvent.Initialization`|
 |PostInitialization（后初始化）|通知模组已初始化完毕|`ModLifecycleEvent.PostInitialization`|
